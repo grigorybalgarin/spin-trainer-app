@@ -1,0 +1,58 @@
+/* Общие токены Spin Trainer. Файл лежит в лендинге для статической публикации и просмотра с диска. */
+:root {
+  --bg: #10181a;
+  --panel: #1a2427;
+  --panel-2: #263235;
+  --line: #36474a;
+  --text: #f2f5f2;
+  --muted: #b1c0bf;
+  --accent: var(--table-accent);
+  --accent-soft: color-mix(in srgb, var(--accent) 12%, var(--panel));
+  --gold: #e5c585;
+  --surface-edge: color-mix(in srgb, var(--muted) 48%, var(--panel));
+  --focus: var(--gold);
+  --on-action: #fff;
+  --primary: #186346;
+  --scrim: rgb(7 15 16 / 66%);
+  --shadow-ink: rgb(5 13 14 / 30%);
+  --shadow-pop: 0 14px 40px var(--shadow-ink), 0 2px 8px var(--shadow-ink);
+  --font-ui: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --text-small: 0.8125rem;
+  --text-body: 0.9375rem;
+  --text-section: 1.125rem;
+  --text-title: clamp(1.5rem, 2.4vw, 2rem);
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --radius-control: 8px;
+  --radius-panel: 12px;
+  --radius-dialog: 18px;
+  --dialog-pad: clamp(var(--space-4), 3vw, 28px);
+  --table-accent: #84dbb6;
+  color-scheme: dark;
+}
+:root[data-theme='light'] {
+  --bg: #f1f3ef;
+  --panel: #ffffff;
+  --panel-2: #e9eeea;
+  --line: #cbd5cf;
+  --text: #1a2926;
+  --muted: #50615b;
+  --accent: #146246;
+  --gold: #70501b;
+  --scrim: rgb(16 31 30 / 42%);
+  --shadow-ink: rgb(19 41 34 / 14%);
+  color-scheme: light;
+}
+@supports not (color: color-mix(in srgb, black, white)) {
+  :root {
+    --accent-soft: #273a38;
+    --surface-edge: #62706f;
+  }
+  :root[data-theme='light'] {
+    --accent-soft: #e3ece9;
+    --surface-edge: #abb3b0;
+  }
+}

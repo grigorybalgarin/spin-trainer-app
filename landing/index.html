@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Spin Trainer — тренажёр префлопа для Spin &amp; Go</title>
+  <meta name="description" content="Тренируйте префлоп за столами 3-Max и один на один. Сверяйте решения с чартами и повторяйте ситуации из своей истории рук.">
+  <link rel="icon" href="images/mark.png">
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="landing.css">
+  <script defer src="config.js"></script>
+  <script defer src="landing.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap mast">
+      <a class="brand" href="#top" lang="en"><img src="images/mark.png" width="36" height="36" alt="">Spin Trainer</a>
+      <nav aria-label="Разделы страницы">
+        <a href="#inside" data-t="navInside">Возможности</a>
+        <a href="#offer" data-t="navOffer">Подписка</a>
+        <a href="#faq" data-t="navFaq">Вопросы</a>
+      </nav>
+      <button id="theme" class="icon-button theme" type="button" aria-pressed="true" aria-label="Тёмная тема" title="Тёмная тема"><span aria-hidden="true">◐</span></button>
+    </div>
+  </header>
+
+  <main id="top" class="wrap">
+    <section class="hero" aria-labelledby="headline">
+      <div class="hero-copy">
+        <p class="context" data-t="format">Тренажёр для 3-Max и хедз-апа</p>
+        <h1 id="headline">
+          <span data-t="title">Префлоп</span>
+          <span data-t="subtitle">в Spin &amp; Go</span>
+        </h1>
+        <p class="lead" data-t="lead">Тренируйте решения до флопа. Сверяйте свой ход с чартом и возвращайтесь к сложным ситуациям из собственной истории рук.</p>
+        <a class="button primary" id="open-trainer" href="../"><span data-t="open">Открыть в браузере</span><span aria-hidden="true">→</span></a>
+        <div class="downloads">
+          <a href="https://grigorybalgarin.github.io/spin-trainer-app/download/Spin-Trainer.dmg" download><span aria-hidden="true">↓</span> <span data-t="mac">Скачать для Mac</span></a>
+          <a href="https://grigorybalgarin.github.io/spin-trainer-app/download/Spin-Trainer-setup.exe" download><span aria-hidden="true">↓</span> <span data-t="win">Скачать для Windows</span></a>
+        </div>
+      </div>
+      <figure class="table-hero">
+        <picture>
+          <source media="(max-width: 540px)" srcset="images/table-phone-dark.webp" data-light-src="images/table-phone-light.webp" width="780" height="728">
+          <img src="images/table-dark.webp" data-light-src="images/table-light.webp" width="1440" height="900" alt="Учебная раздача с игроком на большом блайнде и кнопками действий" data-alt="tableAlt" fetchpriority="high">
+        </picture>
+      </figure>
+    </section>
+
+    <section id="inside" class="inside">
+      <h2 data-t="inside">Внутри тренажёра</h2>
+      <div class="features">
+        <article>
+          <a class="thumb" href="images/answer-dark.webp" aria-labelledby="trainer-title enlarge">
+            <img src="images/answer-dark.webp" data-light-src="images/answer-light.webp" width="1280" height="800" alt="Стол с картами игрока и пояснением правильного решения" data-alt="trainerImage" loading="lazy">
+            <span class="enlarge-icon" aria-hidden="true">⤢</span>
+          </a>
+          <h3 id="trainer-title" data-t="trainer">Тренировка за столом</h3>
+          <p data-t="trainerDesc">Выберите позицию и глубину стека. После каждого хода тренажёр покажет ответ по чарту.</p>
+          <a class="text-link feature-link" data-view="trainer" href="../">Начать тренировку</a>
+        </article>
+        <article>
+          <a class="thumb" href="images/chart-dark.webp" aria-labelledby="chart-title enlarge">
+            <img src="images/chart-dark.webp" data-light-src="images/chart-light.webp" width="1088" height="680" alt="Матрица стартовых рук и выбор глубины стека" data-alt="chartImage" loading="lazy">
+            <span class="enlarge-icon" aria-hidden="true">⤢</span>
+          </a>
+          <h3 id="chart-title" data-t="charts">Чарты префлопа</h3>
+          <p data-t="chartDesc">Посмотрите, какие руки входят в диапазон. Сравните, как он меняется при другом стеке.</p>
+          <a class="text-link feature-link" data-view="charts" href="../?view=charts">Посмотреть чарты</a>
+        </article>
+        <article>
+          <a class="thumb" href="images/history-dark.webp" aria-labelledby="history-title enlarge">
+            <img src="images/history-dark.webp" data-light-src="images/history-light.webp" width="1280" height="800" alt="График результата и показатели по загруженным рукам" data-alt="historyImage" loading="lazy">
+            <span class="enlarge-icon" aria-hidden="true">⤢</span>
+          </a>
+          <h3 id="history-title" data-t="history">История рук</h3>
+          <p data-t="historyDesc">Загрузите сыгранные раздачи. Найдите расхождения с чартом и отправьте эти руки на тренировку.</p>
+          <a class="text-link feature-link" data-view="history" href="../?view=history">Перейти к истории рук</a>
+        </article>
+      </div>
+      <span id="enlarge" hidden data-t="enlarge">Увеличить снимок</span>
+    </section>
+
+    <section class="offer" id="offer">
+      <div><p class="context" data-t="terms">Предварительные условия</p><h2 data-t="subscription">Подписка Spin Trainer</h2></div>
+      <div class="terms"><p><strong id="price"></strong> <span data-t="perMonth">в месяц</span></p><p id="trial"></p></div>
+      <a class="button primary" id="buy" href="../#buy"><span data-t="buy">Купить</span><span aria-hidden="true">→</span></a>
+    </section>
+
+    <section class="info" id="faq">
+      <div class="support">
+        <h2 data-t="support">Поддержка</h2>
+        <p data-t="supportDesc">Контакт для вопросов перед покупкой появится здесь до начала продаж.</p>
+        <a class="text-link" id="support-contact" hidden><span data-t="contactSupport">Написать в поддержку</span> ↗</a>
+      </div>
+      <div class="faq">
+        <h2 data-t="questions">Вопросы и ответы</h2>
+        <details><summary data-t="faqStart">Можно начать без установки?</summary><p data-t="faqStartA">Да. Нажмите «Открыть в браузере», выберите ситуацию в тренажёре и сыграйте первую учебную раздачу.</p></details>
+        <details><summary data-t="faqFiles">Какие истории рук можно загрузить?</summary><p data-t="faqFilesA">Текстовые истории PokerStars и GG / PokerOK, а также XML из iPoker. Файлы можно загрузить и в ZIP-архиве. Раздачи сохраняются на вашем устройстве.</p></details>
+        <details><summary data-t="faqSets">Можно заниматься по своим чартам?</summary><p data-t="faqSetsA">Да. Во вкладке «Чарты» сделайте копию набора и отредактируйте её или импортируйте готовый набор.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><span lang="en">Spin Trainer</span><span data-t="footer">Учебный тренажёр · 18+</span></footer>
+
+  <dialog id="checkout" aria-labelledby="checkout-title">
+    <form method="dialog"><button class="icon-button close" aria-label="Закрыть">×</button></form>
+    <p class="context" data-t="demo">Демонстрация покупки</p>
+    <h2 id="checkout-title" data-t="checkout">Как оформить подписку</h2>
+    <ol class="steps">
+      <li><b data-t="email">Укажите почту</b><span data-t="emailDesc">Она станет логином. На неё придут чек и ссылка для входа.</span></li>
+      <li><b data-t="payment">Оплатите подписку</b><span data-t="paymentDesc">После запуска продаж оплата пройдёт через ЮKassa.</span></li>
+      <li><b data-t="password">Придумайте пароль</b><span data-t="passwordDesc">После оплаты откроется вкладка для создания пароля. К этому шагу можно вернуться по ссылке из письма.</span></li>
+    </ol>
+    <p class="demo-note" data-t="demoNote">Это предварительный просмотр. Продажи пока закрыты.</p>
+  </dialog>
+  <dialog id="viewer" aria-labelledby="viewer-title">
+    <div class="viewer-head"><h2 id="viewer-title"></h2><form method="dialog"><button class="icon-button close" aria-label="Закрыть">×</button></form></div>
+    <img id="large-preview" alt="">
+  </dialog>
+</body>
+</html>

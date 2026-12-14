@@ -1,0 +1,19 @@
+{
+  "version": "0.19.1",
+  "notes": "- В компактном окне macOS стол оставляет место для кнопок решения. Проверка установщика распознаёт подпись банка с двоеточием и без него.\n- Гостевой чат работает в публичной версии и на закрытом стенде при настройке отдельного адреса поддержки.",
+  "pub_date": "2026-12-14T08:13:28.513845+00:00",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNXJkaWcvYVZZRmZRQUpOZDVWQjFQY3RaNWoydXhBME1ROVpoaVU0MlVrd2RYTlVlcElNOS8zV1Uwdll2Y0JxZ0VsUjhSVENPVi9pVjhGTTAzWU16MUpBQm9wUlJ4RXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjM1ODk0CWZpbGU6U3BpbiBUcmFpbmVyXzAuMTkuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xOS4xCldiT213cVBYOU9lcnlLRDIzY1FFT3lZa2Z3OXN4UE9SM1lRN2c0SUlpalp6NU00Z0pyLzh5S1NWQWlYaE0remQyd2g1bFY0UmdTdjhGTWd0VEh4QURnPT0K",
+      "url": "https://grigorybalgarin.github.io/spin-trainer-app/download/Spin-Trainer-0.19.1-setup.exe"
+    },
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNXJkaWcvYVZZRlJ5VzZMTkVUOTFONlg3aWlXMG5wL1hTditOMzdGL1VhbWkzS21wNXMrR2kvbGJ5MmQ1UWRkN0hweXZqQU00OE5wVFpZOGlXeHN0MGFUT29HaVhVUEFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjM1NzA3CWZpbGU6U3BpbiBUcmFpbmVyLmFwcC50YXIuZ3oJdmVyc2lvbjowLjE5LjEKVVZTSTQrRTB0bFlEYmVNL08wQ3d3TVFPK3FNbmZLUVVSNnVjZG9hTjN1aVh6am5vM2RIQTk4WlVoemZSNWZxZHowSkgzSnZxcUVIbjBmMVQ5T2tyRFE9PQo=",
+      "url": "https://grigorybalgarin.github.io/spin-trainer-app/download/Spin-Trainer-0.19.1.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNXJkaWcvYVZZRlJ5VzZMTkVUOTFONlg3aWlXMG5wL1hTditOMzdGL1VhbWkzS21wNXMrR2kvbGJ5MmQ1UWRkN0hweXZqQU00OE5wVFpZOGlXeHN0MGFUT29HaVhVUEFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjM1NzA3CWZpbGU6U3BpbiBUcmFpbmVyLmFwcC50YXIuZ3oJdmVyc2lvbjowLjE5LjEKVVZTSTQrRTB0bFlEYmVNL08wQ3d3TVFPK3FNbmZLUVVSNnVjZG9hTjN1aVh6am5vM2RIQTk4WlVoemZSNWZxZHowSkgzSnZxcUVIbjBmMVQ5T2tyRFE9PQo=",
+      "url": "https://grigorybalgarin.github.io/spin-trainer-app/download/Spin-Trainer-0.19.1.app.tar.gz"
+    }
+  }
+}
